@@ -1,0 +1,19 @@
+name = "andhra-info-updates"
+main = "cloudflare-worker.js"
+account_id = "9318b97d51f65a460eba61d3f18d2c5e"
+compatibility_date = "2026-11-27"
+workers_dev = true
+preview_urls = false
+
+[vars]
+INSTAGRAM_ACCOUNT_ID = "17841439120010701"
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+
+[[kv_namespaces]]
+binding = "NEWS_CACHE"
+id = "47dbb8ac27804ccca284ebecc361fac8"

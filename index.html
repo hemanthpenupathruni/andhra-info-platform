@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andhra Info | Andhra Pradesh Information Hub</title>
+  <meta name="description" content="Discover Andhra Pradesh — tourism, temples, jobs, transport, local information and useful services, all in one place." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="latest-updates-widget.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="#" class="brand-area">
+        <div class="logo-box">
+          <img
+            src="assets/vizag-vihari-logo.png"
+            alt="Vizag Vihari Logo"
+            class="brand-logo"
+          />
+        </div>
+
+        <div class="brand-divider"></div>
+
+        <div class="brand-text">
+          <div class="site-name">
+  <span class="brand-prefix">Andhra's</span>
+<span class="brand-highlight">Famous Website</span>
+  <span class="brand-tagline">Every Updates at one place</span>
+</div>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Explore</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="shop.html" class="nav-link shop-link">Shop</a>
+        <a
+          href="https://www.instagram.com/vizagviharii/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-contact"
+        >
+          Contact <span class="contact-arrow">↗</span>
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-orange"></div>
+      <div class="hero-glow hero-glow-blue"></div>
+
+      <div class="hero-content">
+        <div class="hero-slider" id="heroSlider">
+          <!-- SLIDE 1 -->
+          <div class="hero-slide active">
+            <div class="hero-label">
+              <span class="label-spark">✦</span>
+              EXPLORE ANDHRA PRADESH
+            </div>
+
+            <h1>
+              Discover Beautiful<br />
+              <span>Places in Andhra</span>
+            </h1>
+
+            <p class="hero-description">
+              Plan your visit with easy-to-follow itineraries for Araku Valley, Vanjangi and more, including routes, timings and must-see spots.
+            </p>
+          </div>
+
+          <!-- SLIDE 2 -->
+          <div class="hero-slide">
+            <div class="hero-label">
+              <span class="label-spark">✦</span>
+              SPIRITUAL ANDHRA
+            </div>
+
+            <h1>
+              Explore Sacred<br />
+              <span>Temples & Destinations</span>
+            </h1>
+
+            <p class="hero-description">
+              Find temple information, darshan details, spiritual places
+              and pilgrimage destinations.
+            </p>
+          </div>
+
+          <!-- SLIDE 3 -->
+          <div class="hero-slide">
+            <div class="hero-label">
+              <span class="label-spark">✦</span>
+              CAREER OPPORTUNITIES
+            </div>
+
+            <h1>
+              Find Jobs & Build<br />
+              <span>Your Future</span>
+            </h1>
+
+            <p class="hero-description">
+              Discover government jobs, recruitment updates, career opportunities
+              and useful exam information.
+            </p>
+          </div>
+
+          <!-- SLIDE 4 -->
+          <div class="hero-slide">
+            <div class="hero-label">
+              <span class="label-spark">✦</span>
+              WHAT'S HAPPENING
+            </div>
+
+            <h1>
+              Stay Updated With<br />
+              <span>Andhra Pradesh</span>
+            </h1>
+
+            <p class="hero-description">
+              Keep track of local updates, important announcements,
+              city developments and latest happenings.
+            </p>
+          </div>
+
+          <!-- SLIDE 5 -->
+          <div class="hero-slide">
+            <div class="hero-label">
+              <span class="label-spark">✦</span>
+              TRAVEL & ESSENTIAL INFORMATION
+            </div>
+
+            <h1>
+              Everything You Need<br />
+              <span>In One Place</span>
+            </h1>
+
+            <p class="hero-description">
+              Access transport information, useful contacts, public services
+              and essential information across Andhra.
+            </p>
+          </div>
+
+          <!-- SLIDER INDICATORS -->
+          <div class="slider-dots">
+            <button class="slider-dot active" aria-label="Slide 1"></button>
+            <button class="slider-dot" aria-label="Slide 2"></button>
+            <button class="slider-dot" aria-label="Slide 3"></button>
+            <button class="slider-dot" aria-label="Slide 4"></button>
+            <button class="slider-dot" aria-label="Slide 5"></button>
+          </div>
+        </div>
+
+        <form class="search-box" id="searchForm">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="What are you looking for?"
+            aria-label="Search Andhra Pradesh information"
+          />
+          <button type="submit">
+            Search <span>→</span>
+          </button>
+        </form>
+
+        <p class="search-hint">
+          Explore information, discover places and find useful updates.
+        </p>
+      </div>
+    </section>
+
+    <!-- LIVE UPDATES -->
+    <section class="home-updates-section" id="latest-updates">
+      <div class="home-updates-container">
+        <div class="home-updates-heading">
+          <div>
+            <span class="home-updates-eyebrow">LATEST UPDATES</span>
+            <h2>Andhra Pradesh, right now</h2>
+            <p>Recent news and Instagram posts from across the state.</p>
+          </div>
+          <a class="home-updates-all" href="latest-updates.html">
+            View all updates <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div
+          id="updates-container"
+          class="home-updates-grid"
+          data-preview-only="true"
+          data-items-per-page="3"
+        >
+          <div class="updates-loading">Loading latest updates...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories-section" id="categories">
+      <div class="section-container">
+        <div class="section-heading">
+          <span class="section-eyebrow">EXPLORE ANDHRA</span>
+          <h2>Explore Categories</h2>
+          <p>Find the information you need across Andhra Pradesh.</p>
+        </div>
+
+        <div class="category-grid">
+          <a href="#" class="category-card">
+            <div class="category-icon orange-icon">🛕</div>
+            <h3>Temples & Darshan</h3>
+            <p>Temple timings, darshan details and spiritual places.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon blue-icon">🏞️</div>
+            <h3>Tourism & Travel</h3>
+            <p>Explore destinations, attractions and travel guides.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon orange-icon">💼</div>
+            <h3>Jobs & Careers</h3>
+            <p>Government and private job updates and notifications.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon blue-icon">🚌</div>
+            <h3>Transport & Travel</h3>
+            <p>Bus services, routes, transport and travel information.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon orange-icon">📰</div>
+            <h3>Local Updates</h3>
+            <p>Latest happenings, announcements and updates.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon blue-icon">🏥</div>
+            <h3>Essential Services</h3>
+            <p>Useful contacts, public services and essential information.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon orange-icon">🎓</div>
+            <h3>Education</h3>
+            <p>Education news, admissions, exams and student resources.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+
+          <a href="#" class="category-card">
+            <div class="category-icon blue-icon">🏛️</div>
+            <h3>Government Services</h3>
+            <p>Government schemes, services and citizen information.</p>
+            <span class="card-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="about-badge">ABOUT ANDHRA INFO</div>
+        <h2>Everything Andhra.<br /><span>All in one place.</span></h2>
+        <p>
+          Andhra Info is an information platform designed to make it easier
+          to discover places, access useful information and stay updated
+          about Andhra Pradesh.
+        </p>
+        <a
+          href="https://www.instagram.com/vizagviharii/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="about-link"
+        >
+          Follow Vizag Vihari <span>↗</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">Andhra's <span>Famous Website</span></div>
+<p>Every Updates at one place</p>
+      <p>Discover Andhra Pradesh, one search at a time.</p>
+      <a href="https://www.instagram.com/vizagviharii/" target="_blank" rel="noopener noreferrer">
+        Powered by Vizag Vihari ↗
+        <div class="footer-socials">
+          <a href="https://www.youtube.com/@vizagviharii" target="_blank" rel="noopener noreferrer">
+            YouTube ↗
+          </a>
+          <a href="https://www.facebook.com/vizagviharii" target="_blank" rel="noopener noreferrer">
+            Facebook ↗
+          </a>
+          <a href="https://www.instagram.com/vizagviharii/" target="_blank" rel="noopener noreferrer">
+            Instagram ↗
+          </a>
+        </div>
+      </a>
+      <div class="footer-bottom">
+        © 2026 Andhra Info. A Vizag Vihari initiative.
+      </div>
+    </div>
+  </footer>
+
+  <!-- SIMPLE MENU + SEARCH INTERACTION -->
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.querySelector(".main-nav");
+
+    menuToggle.addEventListener("click", () => {
+      mainNav.classList.toggle("nav-open");
+      menuToggle.classList.toggle("menu-active");
+    });
+
+    document.querySelectorAll(".main-nav a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("nav-open");
+        menuToggle.classList.remove("menu-active");
+      });
+    });
+
+    document.getElementById("searchForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const query = document.getElementById("searchInput").value.trim();
+
+      if (query) {
+        alert("Search feature for '" + query + "' will be added soon!");
+      } else {
+        document.getElementById("searchInput").focus();
+      }
+    });
+
+    // HERO SLIDER
+    const heroSlides = document.querySelectorAll(".hero-slide");
+    const sliderDots = document.querySelectorAll(".slider-dot");
+
+    let currentSlide = 0;
+    let sliderInterval;
+
+    function showSlide(index) {
+      heroSlides[currentSlide].classList.remove("active");
+      sliderDots[currentSlide].classList.remove("active");
+
+      currentSlide = index;
+
+      heroSlides[currentSlide].classList.add("active");
+      sliderDots[currentSlide].classList.add("active");
+    }
+
+    function nextSlide() {
+      const next = (currentSlide + 1) % heroSlides.length;
+      showSlide(next);
+    }
+
+    function startSlider() {
+      clearInterval(sliderInterval);
+      sliderInterval = setInterval(nextSlide, 5000);
+    }
+
+    function resetSlider() {
+      clearInterval(sliderInterval);
+      startSlider();
+    }
+
+    sliderDots.forEach((dot, index) => {
+      dot.addEventListener("click", () => {
+        showSlide(index);
+        resetSlider();
+      });
+    });
+
+    const heroSlider = document.getElementById("heroSlider");
+
+    heroSlider.addEventListener("mouseenter", () => {
+      clearInterval(sliderInterval);
+    });
+
+    heroSlider.addEventListener("mouseleave", () => {
+      startSlider();
+    });
+
+    startSlider();
+  </script>
+
+  <script src="latest-updates.js"></script>
+</body>
+</html>

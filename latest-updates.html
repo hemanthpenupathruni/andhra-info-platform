@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Latest Updates | Andhra Info</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="latest-updates.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <div class="brand-area">
+                <a href="index.html" class="brand-home-link" aria-label="Andhra's Famous Website home">
+                    <div class="logo-box">
+                        <img
+                            src="assets/vizag-vihari-logo.png"
+                            alt="Vizag Vihari Logo"
+                            class="brand-logo"
+                        >
+                    </div>
+                </a>
+
+                <div class="brand-divider" aria-hidden="true"></div>
+
+                <div class="brand-text">
+                    <div class="site-name">
+                        <span class="brand-prefix">Andhra's</span>
+                        <span class="brand-highlight">Famous Website</span>
+                        <span class="brand-tagline">Every Updates at one place</span>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#categories" class="nav-link">Explore</a>
+                <a href="index.html#about" class="nav-link">About</a>
+                <a href="shop.html" class="nav-link shop-link">Shop</a>
+                <a
+                    href="https://www.instagram.com/vizagviharii/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="nav-contact"
+                >
+                    Contact <span class="contact-arrow">↗</span>
+                </a>
+            </nav>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Toggle menu"
+                aria-controls="mainNav"
+                aria-expanded="false"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main class="updates-page">
+        <div class="updates-container">
+            <header class="updates-header">
+                <div class="updates-badge">
+                    ✦ ANDHRA INFO UPDATES
+                </div>
+
+                <h1>
+                    Andhra Pradesh <span>Latest Updates</span>
+                </h1>
+
+                <p>
+                    Stay informed with the latest news, announcements,
+                    government updates, city developments and happenings
+                    from across Andhra Pradesh.
+                </p>
+            </header>
+
+            <div class="updates-status">
+                <span class="status-dot"></span>
+                <span>Latest updates from across Andhra Pradesh</span>
+            </div>
+
+            <div id="updates-container" class="updates-grid">
+                <div class="updates-loading">
+                    Loading latest updates...
+                </div>
+            </div>
+
+            <a href="index.html" class="updates-back">
+                ← Back to Home
+            </a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-brand">Andhra's <span>Famous Website</span></div>
+            <p>Every Updates at one place</p>
+
+            <a
+                href="https://www.instagram.com/vizagviharii/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Powered by Vizag Vihari ↗
+            </a>
+
+            <div class="footer-socials">
+                <a
+                    href="https://www.youtube.com/@vizagviharii"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    YouTube ↗
+                </a>
+                <a
+                    href="https://www.facebook.com/vizagviharii"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Facebook ↗
+                </a>
+                <a
+                    href="https://www.instagram.com/vizagviharii/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Instagram ↗
+                </a>
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 Andhra Info. A Vizag Vihari initiative.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (() => {
+            const menuToggle = document.getElementById("menuToggle");
+            const mainNav = document.getElementById("mainNav");
+
+            menuToggle.addEventListener("click", () => {
+                const isOpen = mainNav.classList.toggle("nav-open");
+                menuToggle.setAttribute("aria-expanded", String(isOpen));
+            });
+
+            mainNav.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    mainNav.classList.remove("nav-open");
+                    menuToggle.setAttribute("aria-expanded", "false");
+                });
+            });
+        })();
+    </script>
+
+    <script src="latest-updates.js"></script>
+</body>
+</html>
